@@ -47,7 +47,7 @@
     "@opentelemetry/instrumentation-http": "^0.302.0",
     "@opentelemetry/instrumentation-ioredis": "^0.74.1",
     "@opentelemetry/instrumentation-pino": "^0.72.1",
-    "@opentelemetry/instrumentation-runtime-node": "^0.39.1",
+    "@opentelemetry/instrumentation-runtime-node": "^0.40.0",
     "@opentelemetry/instrumentation-undici": "^0.36.1",
     "@opentelemetry/resources": "^3.1.2",
     "@opentelemetry/sdk-logs": "^3.1.2",
