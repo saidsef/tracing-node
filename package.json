@@ -38,7 +38,7 @@
     "@opentelemetry/exporter-logs-otlp-grpc": "^0.302.0",
     "@opentelemetry/exporter-metrics-otlp-grpc": "^0.302.0",
     "@opentelemetry/exporter-trace-otlp-grpc": "^0.302.0",
-    "@opentelemetry/instrumentation": "^0.302.0",
+    "@opentelemetry/instrumentation": "^0.303.0",
     "@opentelemetry/instrumentation-aws-sdk": "^0.81.1",
     "@opentelemetry/instrumentation-connect": "^0.69.1",
     "@opentelemetry/instrumentation-dns": "^0.69.1",
